@@ -1,6 +1,6 @@
-What is JSX, and why is it used?
+1.What is JSX, and why is it used?
 Ans: JSX is kind of like HTML inside JavaScript. It’s not really HTML, but it looks like it, and it lets us write UI stuff in a way that feels natural. Instead of using a bunch of createElement() calls, we can just type out what the UI should look like, and React figures it out behind the scenes. It's used because... well, it just makes building interfaces in React easier and cleaner. Less messy, more readable.
-What is the difference between State and Props?
+2.What is the difference between State and Props?
 Ans: Props is like the stuff we pass into a function – they're inputs. A parent component gives props to a child, and the child just uses them. It doesn't change them.
 State, on the other hand, is like internal memory – it's stuff a component keeps track of and can update on its own. So if something changes in your component (like a button being clicked), we'd usually update the state.
 What is the useState hook, and how does it work?
