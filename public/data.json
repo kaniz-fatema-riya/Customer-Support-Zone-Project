@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login issue",
+    "description": "User cannot log in with correct credentials",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-20 | T09:15:00Z"
+  },
+  {
+    "id": 2,
+    "title": "Payment failure",
+    "description": "Transaction not going through on checkout",
+    "customer": "Bob Smith",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-09-21 | T11:42:00Z"
+  },
+  {
+    "id": 3,
+    "title": "Slow loading dashboard",
+    "description": "Dashboard takes more than 30 seconds to load",
+    "customer": "Charlie Davis",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-19 | T14:30:00Z"
+  },
+  {
+    "id": 4,
+    "title": "Email not received",
+    "description": "Customer not receiving confirmation emails",
+    "customer": "Diana Green",
+    "priority": "High",
+    "status": "Resolved",
+    "createdAt": "2025-09-22 | T08:25:00Z"
+  },
+  {
+    "id": 5,
+    "title": "Error 500 on profile update",
+    "description": "Internal server error when updating user profile",
+    "customer": "Ethan Brown",
+    "priority": "Critical",
+    "status": "Open",
+    "createdAt": "2025-09-23 | T10:05:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Password reset link expired",
+    "description": "Password reset link not valid after 5 minutes",
+    "customer": "Fiona White",
+    "priority": "Medium",
+    "status": "Closed",
+    "createdAt": "2025-09-18 | T16:50:00Z"
+  },
+  {
+    "id": 7,
+    "title": "App crash on startup",
+    "description": "Mobile app crashes immediately after opening",
+    "customer": "George King",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdAt": "2025-09-24 | T07:40:00Z"
+  },
+  {
+    "id": 8,
+    "title": "Report export not working",
+    "description": "Unable to download monthly reports in PDF format",
+    "customer": "Hannah Lee",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-09-15 | T12:00:00Z"
+  },
+  {
+    "id": 9,
+    "title": "UI alignment issue",
+    "description": "Buttons overlapping on small screen devices",
+    "customer": "Ian Thomas",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-09-17 | T09:10:00Z"
+  },
+  {
+    "id": 10,
+    "title": "Notification delay",
+    "description": "Push notifications delayed by several hours",
+    "customer": "Jenna Parker",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-25 | T19:20:00Z"
+  },
+  {
+    "id": 11,
+    "title": "Account locked",
+    "description": "User account locked after failed login attempts",
+    "customer": "Kevin Scott",
+    "priority": "High",
+    "status": "Closed",
+    "createdAt": "2025-09-16 | T15:35:00Z"
+  },
+  {
+    "id": 12,
+    "title": "Broken image links",
+    "description": "Product images not loading on catalog page",
+    "customer": "Laura Martinez",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdAt": "2025-09-26 | T13:55:00Z"
+  }
+]
